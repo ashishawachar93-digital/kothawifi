@@ -14,10 +14,11 @@ shipping.html
 terms.html
 robots.txt
 sitemap.xml
+llms.txt
 404.html
 
 This version keeps the existing homepage plan/payment UI and UPI flow, adds lightweight animation,
-SEO metadata, sitemap/robots, and optimized image assets.
+SEO metadata, sitemap/robots, an LLM-readable business summary, and optimized image assets.
 
 IMPORTANT:
 - Do NOT put Razorpay Key Secret in index.html or GitHub.
