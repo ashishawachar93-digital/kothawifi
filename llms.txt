@@ -12,6 +12,10 @@ Base URL: https://kothawifi.in/
 - The website describes the service as a local connectivity service. Plan income mainly supports network equipment, internet connectivity, and maintenance costs.
 - Internet performance and availability can vary with upstream connectivity and local network conditions.
 
+## Community education support
+
+According to the service provider, books and educational materials are provided each year to students in all Zilla Parishad (ZP) schools in Kotha.
+
 ## WiFi plans
 
 The project website currently lists these packs. Prices, data limits, validity, speeds, and availability can change; confirm them on the pricing page before purchase.
