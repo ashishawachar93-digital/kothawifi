@@ -1,20 +1,22 @@
 # Digital Grampanchayat WiFi — Kotha
 
-> Digital Grampanchayat WiFi is a local WiFi connectivity service for Kotha, India, provided by Ashish Awachar. It offers prepaid WiFi packs for local users.
+> Ashish Awachar developed Kotha's Digital Grampanchayat WiFi zone and pay-and-use access software to address the village's limited network connectivity. The service makes high-quality internet available across Kotha and supports students' education.
 
 Base URL: https://kothawifi.in/
 
-## About the service
+## Mission
+
+Kotha has weak or unavailable mobile-network coverage. To help solve this connectivity problem, Ashish Awachar developed the Digital Grampanchayat WiFi zone and its pay-and-use software. The service makes high-quality internet available across the village WiFi zone.
+
+This initiative is a step toward helping every child access educational resources and build a brighter future. Each year, books and educational materials are provided to all students in Kotha's Zilla Parishad (ZP) schools.
+
+## Service details
 
 - Service name: Digital Grampanchayat WiFi
 - Service area: Kotha, India
-- Service provider: Ashish Awachar
-- The website describes the service as a local connectivity service. Plan income mainly supports network equipment, internet connectivity, and maintenance costs.
-- Internet performance and availability can vary with upstream connectivity and local network conditions.
-
-## Community education support
-
-According to the service provider, books and educational materials are provided each year to students in all Zilla Parishad (ZP) schools in Kotha.
+- Developed by: Ashish Awachar
+- Access model: Pay and use
+- Network performance and availability may vary with upstream connectivity and local network conditions.
 
 ## WiFi plans
 
@@ -43,4 +45,4 @@ The project website currently lists these packs. Prices, data limits, validity, 
 
 ## Notes
 
-Do not assume coverage outside Kotha, a guaranteed internet speed, or that a plan is currently available. Refer users to the website's pricing and contact pages for current details.
+Do not assume coverage outside Kotha, a guaranteed speed, or that a plan is currently available. Refer users to the website's pricing and contact pages for current details.
