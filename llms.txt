@@ -1,0 +1,42 @@
+# Digital Grampanchayat WiFi — Kotha
+
+> Digital Grampanchayat WiFi is a local WiFi connectivity service for Kotha, India, provided by Ashish Awachar. It offers prepaid WiFi packs for local users.
+
+Base URL: https://kothawifi.in/
+
+## About the service
+
+- Service name: Digital Grampanchayat WiFi
+- Service area: Kotha, India
+- Service provider: Ashish Awachar
+- The website describes the service as a local connectivity service. Plan income mainly supports network equipment, internet connectivity, and maintenance costs.
+- Internet performance and availability can vary with upstream connectivity and local network conditions.
+
+## WiFi plans
+
+The project website currently lists these packs. Prices, data limits, validity, speeds, and availability can change; confirm them on the pricing page before purchase.
+
+- ₹1: 100 MB, 1 hour
+- ₹5: 1 GB, 24 hours
+- ₹10: 3 GB, 24 hours
+- ₹20: 7 GB, 2 days
+- ₹25 Premium: 10 GB, 24 hours
+- ₹65 Monthly: 10 GB, 30 days
+- ₹100 Gaming: 30 GB, 30 days
+- ₹199 Family: 50 GB, up to 2 users, 30 days
+- ₹500 Home: 500 GB, up to 6 users, 1 month
+
+## Website pages
+
+- [Home](https://kothawifi.in/): Overview and available WiFi packs.
+- [About](https://kothawifi.in/about.html): Service background and operating purpose.
+- [Pricing](https://kothawifi.in/pricing.html): Pack prices, data limits, and validity.
+- [Contact](https://kothawifi.in/contact.html): Contact and service-support information.
+- [Terms and conditions](https://kothawifi.in/terms.html): Service, voucher, and acceptable-use terms.
+- [Privacy policy](https://kothawifi.in/privacy.html): Information handling and privacy details.
+- [Refund policy](https://kothawifi.in/refund.html): Refund information.
+- [Shipping policy](https://kothawifi.in/shipping.html): Shipping information published by the service.
+
+## Notes
+
+Do not assume coverage outside Kotha, a guaranteed internet speed, or that a plan is currently available. Refer users to the website's pricing and contact pages for current details.
